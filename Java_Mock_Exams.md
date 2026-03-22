@@ -29,30 +29,45 @@ public class Main {
 ```
 
 a) 5 then 6
+
 b) 5 then 7
+
 c) 6 then 7
+
 d) 6 then 8
+
 e) 5 then 8
+
 
 ---
 
 **2.** Which of the following is a valid entry point for a Java application?
 
 a) `public void main(String[] args)`
+
 b) `static void main(String args)`
+
 c) `public static void main(String[] args)`
+
 d) `public static int main(String[] args)`
+
 e) `public main(String[] args)`
+
 
 ---
 
 **3.** What does the JVM execute?
 
 a) `.java` source files directly
+
 b) Machine code compiled by `javac`
+
 c) Bytecode stored in `.class` files
+
 d) XML configuration descriptors
+
 e) Assembly language instructions
+
 
 ---
 
@@ -65,20 +80,30 @@ System.out.println(s.length());
 ```
 
 a) 5
+
 b) 10
+
 c) 11
+
 d) 12
+
 e) 6
+
 
 ---
 
 **5.** Which keyword prevents a method from being overridden in a subclass?
 
 a) `static`
+
 b) `abstract`
+
 c) `private`
+
 d) `final`
+
 e) `sealed`
+
 
 ---
 
@@ -101,20 +126,30 @@ System.out.println(a.sound());
 ```
 
 a) `...`
+
 b) `Woof`
+
 c) Compilation error
+
 d) Runtime exception
+
 e) `null`
+
 
 ---
 
 **7.** Which access modifier makes a field accessible only within its own class?
 
 a) `public`
+
 b) `protected`
+
 c) `default` (no modifier)
+
 d) `private`
+
 e) `internal`
+
 
 ---
 
@@ -126,20 +161,30 @@ System.out.println(arr[arr.length - 2]);
 ```
 
 a) 30
+
 b) 40
+
 c) 50
+
 d) 20
+
 e) 10
+
 
 ---
 
 **9.** Which statement about constructors is correct?
 
 a) A constructor must have a return type of `void`
+
 b) A constructor name must differ from the class name
+
 c) A class can have only one constructor
+
 d) Constructors can be overloaded
+
 e) Constructors are inherited by subclasses
+
 
 ---
 
@@ -153,20 +198,30 @@ System.out.println(a.equals(b));
 ```
 
 a) `false` then `false`
+
 b) `true` then `false`
+
 c) `false` then `true`
+
 d) `true` then `true`
+
 e) Compilation error
+
 
 ---
 
 **11.** Which of the following correctly declares an `ArrayList` of `String` in modern Java?
 
 a) `ArrayList list = new ArrayList<String>();`
+
 b) `List<String> list = new ArrayList<String>();`
+
 c) `List<String> list = new ArrayList<>();`
+
 d) Both b and c are correct
+
 e) `ArrayList<String> list = new List<>();`
+
 
 ---
 
@@ -180,30 +235,45 @@ System.out.println(x >> 1);
 ```
 
 a) 1 then 5
+
 b) 3 then 5
+
 c) 1 then 4
+
 d) 3 then 4
+
 e) 0 then 5
+
 
 ---
 
 **13.** Which of the following is an unchecked exception?
 
 a) `IOException`
+
 b) `SQLException`
+
 c) `NullPointerException`
+
 d) `FileNotFoundException`
+
 e) `ClassNotFoundException`
+
 
 ---
 
 **14.** What is the correct way to handle a checked exception?
 
 a) Ignore it — the JVM handles it automatically
+
 b) Use a `try-catch` block or declare it with `throws` in the method signature
+
 c) Use only `throw` to re-throw it
+
 d) Wrap it in an `if` statement
+
 e) Checked exceptions cannot be handled in Java
+
 
 ---
 
@@ -228,20 +298,30 @@ System.out.println(s.area() > 3.0);
 ```
 
 a) `false`
+
 b) `true`
+
 c) Compilation error
+
 d) `0.0`
+
 e) Runtime exception
+
 
 ---
 
 **16.** In the MVC pattern as applied to the OXO game, which component is responsible for handling user input?
 
 a) Model
+
 b) View
+
 c) Controller
+
 d) Interface
+
 e) Observer
+
 
 ---
 
@@ -255,20 +335,30 @@ for (int i = 0; i < 5; i++) {
 ```
 
 a) `0 1 2 3 4`
+
 b) `0 1 2 3`
+
 c) `0 1 2`
+
 d) `1 2 3`
+
 e) `0 1 2 3 `
+
 
 ---
 
 **18.** Which of the following correctly describes the relationship between a superclass and subclass?
 
 a) A subclass IS-A superclass
+
 b) A superclass IS-A subclass
+
 c) A subclass HAS-A superclass
+
 d) They share the same memory address
+
 e) Subclasses cannot override superclass methods
+
 
 ---
 
@@ -282,30 +372,45 @@ System.out.println(a | b);
 ```
 
 a) 2 then 7
+
 b) 2 then 6
+
 c) 3 then 7
+
 d) 0 then 7
+
 e) 6 then 7
+
 
 ---
 
 **20.** Which keyword is used to explicitly call a superclass constructor?
 
 a) `this()`
+
 b) `super()`
+
 c) `parent()`
+
 d) `base()`
+
 e) `extends()`
+
 
 ---
 
 **21.** What does `@Override` do in Java?
 
 a) Forces the JVM to always use the overriding method
+
 b) Is a compiler annotation that checks the method actually overrides a superclass method
+
 c) Marks a method as overloaded
+
 d) Prevents the method from being called polymorphically
+
 e) Has no effect; it is purely documentation
+
 
 ---
 
@@ -318,30 +423,45 @@ System.out.println(s.charAt(3));
 ```
 
 a) `Prog` then `g`
+
 b) `Prog` then `g`
+
 c) `Prog` then `g`
+
 d) `Prog` then `r`
+
 e) `Prog` then `o`
+
 
 ---
 
 **23.** In Java, what is the default value of an uninitialized `int` field in a class?
 
 a) `null`
+
 b) `undefined`
+
 c) `-1`
+
 d) `0`
+
 e) Compilation error
+
 
 ---
 
 **24.** Which interface must a class implement to be used in a for-each loop?
 
 a) `Iterator<E>`
+
 b) `Iterable<E>`
+
 c) `Collection<E>`
+
 d) `Enumerable<E>`
+
 e) `Loopable<E>`
+
 
 ---
 
@@ -355,10 +475,15 @@ System.out.println(s.name());
 ```
 
 a) 2 then `AUTUMN`
+
 b) 3 then `AUTUMN`
+
 c) 2 then `autumn`
+
 d) 1 then `SUMMER`
+
 e) 3 then `autumn`
+
 
 ---
 ---
@@ -391,20 +516,30 @@ public class Test {
 ```
 
 a) 0
+
 b) 1
+
 c) 2
+
 d) 3
+
 e) Compilation error
+
 
 ---
 
 **2.** Which of the following statements about interfaces in Java is correct?
 
 a) An interface can contain instance variable fields with values
+
 b) A class can implement multiple interfaces
+
 c) An interface can extend a class
+
 d) Interface methods must always be `abstract`
+
 e) A class implementing an interface need not implement all its methods
+
 
 ---
 
@@ -417,20 +552,30 @@ System.out.println(x);
 ```
 
 a) 7
+
 b) 8
+
 c) 10
+
 d) 12
+
 e) 14
+
 
 ---
 
 **4.** Which of the following correctly describes an abstract class?
 
 a) It cannot have any constructors
+
 b) It can be instantiated directly
+
 c) It can have both abstract and concrete methods
+
 d) All its methods must be abstract
+
 e) It cannot extend another class
+
 
 ---
 
@@ -442,20 +587,30 @@ Cat c = (Cat) a;
 ```
 
 a) Compilation error
+
 b) `NullPointerException`
+
 c) `ClassCastException` at runtime
+
 d) The object is silently converted to `Cat`
+
 e) `IllegalArgumentException`
+
 
 ---
 
 **6.** Which collection type allows key-value pair storage?
 
 a) `ArrayList<E>`
+
 b) `LinkedList<E>`
+
 c) `HashMap<K,V>`
+
 d) `TreeSet<E>`
+
 e) `Stack<E>`
+
 
 ---
 
@@ -470,20 +625,30 @@ System.out.println(sum);
 ```
 
 a) 0
+
 b) 1
+
 c) 3
+
 d) 6
+
 e) 123
+
 
 ---
 
 **8.** In the OXO game MVC, what does the Model store?
 
 a) The visual rendering of the board
+
 b) The game logic and current state (board contents, players, win threshold)
+
 c) The user's keyboard input
+
 d) The network connection details
+
 e) The animation frames
+
 
 ---
 
@@ -502,20 +667,30 @@ try {
 ```
 
 a) `Done` then `Finally`
+
 b) `Caught`
+
 c) `Caught` then `Finally`
+
 d) `Finally`
+
 e) `Done`
+
 
 ---
 
 **10.** Which is the correct way to declare a static method that returns the number of instances created?
 
 a) `public int getCount() { return count; }`
+
 b) `public static int getCount() { return count; }`
+
 c) `static public void getCount() { return count; }`
+
 d) `public final int getCount() { return count; }`
+
 e) `abstract static int getCount();`
+
 
 ---
 
@@ -528,20 +703,30 @@ System.out.println(s.indexOf("o"));
 ```
 
 a) `true` then 4
+
 b) `true` then 7
+
 c) `false` then 4
+
 d) `true` then 4
+
 e) `false` then 7
+
 
 ---
 
 **12.** Which statement about the `finally` block is correct?
 
 a) It only executes when no exception is thrown
+
 b) It only executes when an exception is thrown
+
 c) It always executes, whether or not an exception is thrown
+
 d) It executes before the `try` block
+
 e) It replaces the `catch` block
+
 
 ---
 
@@ -563,30 +748,45 @@ public class Main {
 ```
 
 a) 0 then 1
+
 b) 10 then 11
+
 c) 0 then 10
+
 d) 10 then 10
+
 e) 1 then 11
+
 
 ---
 
 **14.** What is the key difference between `Iterator<E>` and `Iterable<E>`?
 
 a) They are identical
+
 b) `Iterable<E>` has a `hasNext()` method; `Iterator<E>` has `iterator()`
+
 c) `Iterable<E>` has `iterator()` which returns an `Iterator<E>`; `Iterator<E>` has `hasNext()` and `next()`
+
 d) `Iterator<E>` is used in for-each loops; `Iterable<E>` is used in while loops
+
 e) `Iterable<E>` extends `Iterator<E>`
+
 
 ---
 
 **15.** What does Single Dynamic Dispatch mean in Java?
 
 a) A method is selected at compile time based on the declared type
+
 b) A method is selected at runtime based on the actual type of the object the method is called on
+
 c) A method is selected based on both the receiver and argument types at runtime
+
 d) Only one method can be dispatched per JVM call
+
 e) Static methods are dispatched dynamically
+
 
 ---
 
@@ -600,10 +800,15 @@ System.out.println(a | b);
 ```
 
 a) 8 then 14
+
 b) 2 then 14
+
 c) 10 then 12
+
 d) 8 then 12
+
 e) 2 then 12
+
 
 ---
 
@@ -615,30 +820,45 @@ System.out.println(s.length());
 ```
 
 a) `IllegalStateException`
+
 b) `ArrayIndexOutOfBoundsException`
+
 c) `ClassCastException`
+
 d) `NullPointerException`
+
 e) `StringIndexOutOfBoundsException`
+
 
 ---
 
 **18.** What does `ConcurrentModificationException` indicate?
 
 a) Two threads accessed the same variable
+
 b) A collection was modified while being iterated using an iterator (fail-fast)
+
 c) The collection exceeded its maximum capacity
+
 d) A deadlock occurred in a multithreaded application
+
 e) An illegal cast was performed during iteration
+
 
 ---
 
 **19.** In the Visitor pattern, what is the purpose of the `accept(Visitor v)` method in an element class?
 
 a) To create a new visitor object
+
 b) To call `v.visit(this)`, enabling double dispatch
+
 c) To iterate through all elements
+
 d) To override the visitor's behavior
+
 e) To check if the visitor is compatible with the element
+
 
 ---
 
@@ -651,20 +871,30 @@ System.out.println(Day.values().length);
 ```
 
 a) 2 then 6
+
 b) 3 then 7
+
 c) 2 then 7
+
 d) 3 then 6
+
 e) 1 then 7
+
 
 ---
 
 **21.** What does the `instanceof` operator do?
 
 a) Checks if an object is exactly of the specified type (no subclasses)
+
 b) Checks if an object is an instance of the specified type or any of its subtypes
+
 c) Casts an object to the specified type
+
 d) Returns the class name of an object
+
 e) Creates a new instance of the specified type
+
 
 ---
 
@@ -684,30 +914,45 @@ public class Main {
 ```
 
 a) 15
+
 b) 5
+
 c) 10
+
 d) 0
+
 e) Compilation error
+
 
 ---
 
 **23.** In Java's exception hierarchy, which of the following is a direct subclass of `Throwable`?
 
 a) `RuntimeException`
+
 b) `Exception`
+
 c) `NullPointerException`
+
 d) `IOException`
+
 e) Both b and c
+
 
 ---
 
 **24.** What must a class implement to provide a custom iterator via the for-each loop?
 
 a) `Cloneable`
+
 b) `Serializable`
+
 c) `Comparable<T>`
+
 d) `Iterable<T>`
+
 e) `Iterator<T>`
+
 
 ---
 
@@ -731,20 +976,30 @@ public class Main {
 ```
 
 a) 1
+
 b) 0
+
 c) 99
+
 d) Compilation error
+
 e) Runtime exception
+
 
 ---
 
 **26.** When a DB server command is successful, it returns a response beginning with:
 
 a) `SUCCESS:`
+
 b) `RESULT:`
+
 c) `[OK]`
+
 d) `OK:`
+
 e) `[SUCCESS]`
+
 
 ---
 ---
@@ -775,30 +1030,45 @@ public class Main {
 ```
 
 a) `1 2 3`
+
 b) `0 1 2`
+
 c) `0 1 2 3`
+
 d) `1 2 3 `
+
 e) Infinite loop
+
 
 ---
 
 **2.** Which of the following correctly describes Java's "Write Once, Run Anywhere" feature?
 
 a) Java source files run directly without compilation
+
 b) `javac` produces platform-specific machine code for each OS
+
 c) `javac` compiles source to bytecode, which the JVM interprets/compiles on any platform
+
 d) The JIT compiler produces portable bytecode
+
 e) Java programs only run on Windows
+
 
 ---
 
 **3.** Which OOP principle is described as "the ability of different objects to respond to the same message in different ways"?
 
 a) Encapsulation
+
 b) Abstraction
+
 c) Inheritance
+
 d) Polymorphism
+
 e) Composition
+
 
 ---
 
@@ -810,20 +1080,30 @@ System.out.println(x >> 2);
 ```
 
 a) 40
+
 b) 5
+
 c) 2
+
 d) 8
+
 e) 2.5
+
 
 ---
 
 **5.** Which of the following is a checked exception?
 
 a) `NullPointerException`
+
 b) `ArrayIndexOutOfBoundsException`
+
 c) `IOException`
+
 d) `StackOverflowError`
+
 e) `ClassCastException`
+
 
 ---
 
@@ -844,20 +1124,30 @@ System.out.println(v.type());
 ```
 
 a) `Vehicle`
+
 b) `Car`
+
 c) `ElectricCar`
+
 d) Compilation error
+
 e) `null`
+
 
 ---
 
 **7.** Which of the following statements about `static` fields is correct?
 
 a) Each instance of the class has its own copy of a static field
+
 b) Static fields are only accessible from static methods
+
 c) Static fields are shared among all instances of a class
+
 d) Static fields cannot be initialized in a static block
+
 e) Static fields must be `final`
+
 
 ---
 
@@ -869,20 +1159,30 @@ System.out.println(s.substring(1, 3));
 ```
 
 a) `abc`
+
 b) `bc`
+
 c) `bcd`
+
 d) `ab`
+
 e) `cd`
+
 
 ---
 
 **9.** A class that cannot be instantiated and may contain abstract methods is called:
 
 a) A final class
+
 b) An interface
+
 c) An abstract class
+
 d) A sealed class
+
 e) A static class
+
 
 ---
 
@@ -896,20 +1196,30 @@ System.out.println(words);
 ```
 
 a) `[Apple, Cherry]`
+
 b) `[Apple, Banana]`
+
 c) `[Banana, Cherry]`
+
 d) `[Apple, Banana, Cherry]`
+
 e) `[]`
+
 
 ---
 
 **11.** Which keyword is used to throw an exception manually?
 
 a) `throws`
+
 b) `raise`
+
 c) `throw`
+
 d) `except`
+
 e) `signal`
+
 
 ---
 
@@ -922,30 +1232,45 @@ System.out.println(a == b);
 ```
 
 a) `false` then `true`
+
 b) `true` then `true`
+
 c) `true` then `false`
+
 d) `false` then `false`
+
 e) Compilation error
+
 
 ---
 
 **13.** In the Iterator pattern, which method checks if more elements exist?
 
 a) `next()`
+
 b) `peek()`
+
 c) `hasNext()`
+
 d) `hasMore()`
+
 e) `isEnd()`
+
 
 ---
 
 **14.** Which statement is true about Java arrays?
 
 a) Arrays in Java grow automatically when full
+
 b) An array's length is accessed via `array.length()`
+
 c) Arrays can only hold primitive types
+
 d) The length of an array is fixed at creation time
+
 e) Arrays are passed by reference, so reassigning the parameter changes the caller's variable
+
 
 ---
 
@@ -958,20 +1283,30 @@ System.out.println(c.ordinal());
 ```
 
 a) 0
+
 b) 1
+
 c) 2
+
 d) 3
+
 e) Compilation error
+
 
 ---
 
 **16.** Which design pattern separates data access logic from the user interface in the OXO game?
 
 a) Singleton
+
 b) Factory
+
 c) Observer
+
 d) MVC (Model-View-Controller)
+
 e) Strategy
+
 
 ---
 
@@ -986,20 +1321,30 @@ for (int val : arr) {
 ```
 
 a) `0 0 7 0 0`
+
 b) `7 0 0 0 0`
+
 c) `0 7 0 0 0`
+
 d) `null null 7 null null`
+
 e) `0 0 0 7 0`
+
 
 ---
 
 **18.** Which of the following best describes double dispatch?
 
 a) Calling the same method twice on the same object
+
 b) Method selection based on the types of both the receiver and one argument at runtime
+
 c) Using two for loops to traverse a 2D array
+
 d) Overloading a method with two parameters
+
 e) Dispatching a method call to two different threads
+
 
 ---
 
@@ -1016,20 +1361,30 @@ new Child();
 ```
 
 a) `Child`
+
 b) `Parent`
+
 c) `Parent` then `Child`
+
 d) `Child` then `Parent`
+
 e) Compilation error
+
 
 ---
 
 **20.** Which of the following is the correct signature of the `hasNext()` method in `Iterator<E>`?
 
 a) `boolean hasNext(E element)`
+
 b) `E hasNext()`
+
 c) `boolean hasNext()`
+
 d) `void hasNext()`
+
 e) `int hasNext()`
+
 
 ---
 
@@ -1042,20 +1397,30 @@ System.out.println(x | 9);
 ```
 
 a) 9 then 15
+
 b) 8 then 14
+
 c) 9 then 14
+
 d) 1 then 15
+
 e) 8 then 15
+
 
 ---
 
 **22.** Which of the following correctly describes the Visitor pattern's `visit()` method?
 
 a) It traverses the element tree automatically
+
 b) It is defined in the element class and calls the visitor
+
 c) It is defined in the concrete visitor and contains the operation logic for a specific element type
+
 d) It replaces the element's own methods
+
 e) It must return `void`
+
 
 ---
 
@@ -1069,20 +1434,30 @@ System.out.println(s1.equals(s2));
 ```
 
 a) `true` then `true`
+
 b) `false` then `false`
+
 c) `true` then `false`
+
 d) `false` then `true`
+
 e) Compilation error
+
 
 ---
 
 **24.** In Java, a class declared as `abstract` can:
 
 a) Be instantiated with `new`
+
 b) Not have any constructors
+
 c) Contain concrete (non-abstract) methods
+
 d) Only extend other abstract classes
+
 e) Not implement interfaces
+
 
 ---
 
@@ -1098,30 +1473,45 @@ System.out.println(sum);
 ```
 
 a) 15
+
 b) 6
+
 c) 9
+
 d) 10
+
 e) 12
+
 
 ---
 
 **26.** Which method must be implemented by a class that implements `Iterable<T>`?
 
 a) `hasNext()`
+
 b) `next()`
+
 c) `iterator()`
+
 d) `forEach()`
+
 e) `stream()`
+
 
 ---
 
 **27.** What exception is thrown if you try to modify an `ArrayList` while iterating it with an `Iterator`?
 
 a) `ModificationException`
+
 b) `IllegalStateException`
+
 c) `ConcurrentModificationException`
+
 d) `UnsupportedOperationException`
+
 e) `IndexOutOfBoundsException`
+
 
 ---
 
@@ -1142,20 +1532,30 @@ x.greet(y);
 ```
 
 a) `A meets A`
+
 b) `B meets A`
+
 c) `A meets B`
+
 d) `B meets B`
+
 e) Compilation error
+
 
 ---
 
 **29.** What does the `throws` keyword in a method signature indicate?
 
 a) The method will definitely throw that exception
+
 b) The method manually throws that exception using `throw`
+
 c) The caller of the method must handle or declare that checked exception
+
 d) The exception is suppressed inside the method
+
 e) The exception type is caught inside the method
+
 
 ---
 
@@ -1169,20 +1569,30 @@ System.out.println(a[0]);
 ```
 
 a) 1
+
 b) 99
+
 c) 0
+
 d) Compilation error
+
 e) Runtime exception
+
 
 ---
 
 **31.** Which of the following is NOT a valid way to iterate over a `List<String>` called `list`?
 
 a) `for (String s : list)`
+
 b) `list.forEach(s -> ...)`
+
 c) Using `Iterator<String> it = list.iterator()`
+
 d) `for (int i = 0; i < list.length; i++)`
+
 e) `for (int i = 0; i < list.size(); i++)`
+
 
 ---
 
@@ -1199,20 +1609,30 @@ System.out.println(b.get() + 8);
 ```
 
 a) `428`
+
 b) `50`
+
 c) Compilation error
+
 d) `42`
+
 e) `8`
+
 
 ---
 
 **33.** In the Visitor pattern applied to a binary tree with `Fork` and `Leaf` nodes, what does `SumVisitor.visit(Leaf l)` typically do?
 
 a) Return the number of leaves
+
 b) Return `l.value` (contributing the leaf's value to the sum)
+
 c) Recurse into the leaf's children
+
 d) Modify the leaf's value
+
 e) Always return 0
+
 
 ---
 
@@ -1225,20 +1645,30 @@ System.out.println(result);
 ```
 
 a) `small`
+
 b) `big`
+
 c) `true`
+
 d) `7`
+
 e) Compilation error
+
 
 ---
 
 **35.** Which of the following correctly describes how Java passes arguments to methods?
 
 a) All arguments are passed by reference
+
 b) Primitive types are passed by value; objects are passed by reference (the reference itself is passed by value)
+
 c) Objects are passed by value (a full copy is made)
+
 d) All arguments are passed by reference, allowing methods to reassign the caller's variable
+
 e) Java uses pass-by-pointer like C
+
 
 ---
 
@@ -1258,20 +1688,30 @@ new Square(3).print();
 ```
 
 a) `Area: 0.0`
+
 b) `Area: 6.0`
+
 c) `Area: 9.0`
+
 d) Compilation error
+
 e) `Area: 3.0`
+
 
 ---
 
 **37.** Which collection preserves insertion order and allows duplicate elements?
 
 a) `HashSet<E>`
+
 b) `TreeSet<E>`
+
 c) `HashMap<K,V>`
+
 d) `ArrayList<E>`
+
 e) `LinkedHashSet<E>`
+
 
 ---
 
@@ -1288,20 +1728,30 @@ System.out.println(count);
 ```
 
 a) 16
+
 b) 12
+
 c) 10
+
 d) 8
+
 e) 6
+
 
 ---
 
 **39.** What is the purpose of the `buffered` wrappers (`BufferedReader`, `BufferedWriter`) in Java I/O?
 
 a) To encrypt file contents automatically
+
 b) To perform byte-by-byte reading without any overhead
+
 c) To improve performance by reducing the number of disk I/O operations via buffering
+
 d) To parse structured data formats like JSON
+
 e) To enable reading from network sockets only
+
 
 ---
 
@@ -1321,20 +1771,30 @@ r.act(c);
 ```
 
 a) `Robot-Robot`
+
 b) `Carrier-Robot`
+
 c) `Carrier-Carrier`
+
 d) Compilation error
+
 e) `Robot-Carrier`
+
 
 ---
 
 **41.** Which of the following about `enum` in Java is correct?
 
 a) `enum` types cannot have methods
+
 b) `enum` types cannot have fields
+
 c) `enum` values are implicitly `public static final`
+
 d) An `enum` can extend a class
+
 e) `enum.ordinal()` starts at 1
+
 
 ---
 
@@ -1351,20 +1811,30 @@ for (String f : fruits) {
 ```
 
 a) `apple`
+
 b) `BANANA`
+
 c) `banana`
+
 d) `CHERRY`
+
 e) Nothing is printed
+
 
 ---
 
 **43.** In the DB server project, which data format is used to persist table data to files?
 
 a) JSON (comma-separated)
+
 b) XML tags
+
 c) Tab-separated values (TSV)
+
 d) Binary serialization
+
 e) CSV (comma-separated values)
+
 
 ---
 
@@ -1378,30 +1848,45 @@ System.out.println(b);
 ```
 
 a) 3 then 6
+
 b) 4 then 6
+
 c) 4 then 8
+
 d) 3 then 8
+
 e) 4 then 7
+
 
 ---
 
 **45.** What does `instanceof` return when called on a `null` reference?
 
 a) `true`
+
 b) `false`
+
 c) `NullPointerException`
+
 d) Compilation error
+
 e) `undefined`
+
 
 ---
 
 **46.** Which of the following is true about the `finally` block when a `return` statement is in the `try` block?
 
 a) The `finally` block is skipped
+
 b) The `finally` block executes before the method returns
+
 c) The `finally` block executes after the method returns
+
 d) A compilation error occurs
+
 e) The return value is discarded
+
 
 ---
 
@@ -1418,30 +1903,45 @@ System.out.println(deque.peek());
 ```
 
 a) 1 then 2
+
 b) 3 then 2
+
 c) 1 then 1
+
 d) 3 then 3
+
 e) 2 then 1
+
 
 ---
 
 **48.** Which annotation should be placed on a method to indicate it overrides a superclass method, causing a compile-time check?
 
 a) `@Virtual`
+
 b) `@Overload`
+
 c) `@Override`
+
 d) `@Polymorphic`
+
 e) `@Inherit`
+
 
 ---
 
 **49.** In the context of the OXO exception handling, which exception would be thrown when a cell that is already occupied is played?
 
 a) `OXOException`
+
 b) `InvalidIdentifierException`
+
 c) `OutsideBoardException`
+
 d) `CellAlreadyTakenException`
+
 e) `IllegalMoveException`
+
 
 ---
 
@@ -1460,10 +1960,15 @@ System.out.println(Calc.add());
 ```
 
 a) 6 then 0
+
 b) 6 then 1
+
 c) 123 then 0
+
 d) Compilation error
+
 e) 6 then `null`
+
 
 ---
 ---
